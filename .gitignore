@@ -1,0 +1,35 @@
+# Claude cache & runtime data
+.claude/cache/
+.claude/sessions/
+.claude/history.jsonl
+.claude/paste-cache/
+.claude/shell-snapshots/
+.claude/debug/
+.claude/stats-cache.json
+.claude/statsig/
+.claude/telemetry/
+.claude/todos/
+.claude/backups/
+.claude/ide/
+.claude/projects/
+.claude/plans/
+.claude/gsd-migration-journal/
+.claude/mcp-servers/
+.claude/plugins/
+.claude/get-shit-done/
+.claude/agents/
+
+# GSD runtime
+.claude/gsd-file-manifest.json
+.claude/gsd-install-state.json
+.claude/package.json
+.claude/launch.json
+
+# Secrets
+.claude/settings.local.json
+.env
+*.env
+
+# OS
+.DS_Store
+.claude/skills/playwright-skill
